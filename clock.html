@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Persian Date and Hour</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: 0;
+    }
+    p{
+      direction: rtl;
+      font-weight: bold;
+      text-align: center;
+      /* padding: 5px; */  
+      background: linear-gradient(300deg, hsl(248, 76%, 69%) , hsl(327, 51%, 64%));
+
+      color: hsl(275, 38%, 11%);
+      font-family: Calibri , Tahoma;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      height: 100vh;
+    }
+    #time{
+      font-size: 4rem;
+    }
+    #date{
+      font-size: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div id="main">
+    <p>
+      <span id="time">22:33:44</span>
+      <br />
+      <span id="date">1398 یکشنبه ,12 خرداد </span>
+    </p>
+  </div>
+
+  <script src="./App.js"></script>
+</body>
+</html>
